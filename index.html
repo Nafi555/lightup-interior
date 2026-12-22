@@ -93,7 +93,8 @@ const areaField=document.querySelector('#area-input'),estimateBtn=document.query
 const taka=n=>'৳'+Math.round(n).toLocaleString('en-IN');
 function calculateEstimate(){const area=Number(areaField.value);if(!Number.isFinite(area)||area<100||area>100000){estimateError.textContent='Please enter a space size between 100 and 100,000 square feet.';estimateTotal.textContent='Enter a valid size';estimateCaption.textContent='The estimate will be shown after you enter your area.';estimateWa.style.display='none';return;}estimateError.textContent='';const low=area*2000,high=area*2500;estimateTotal.textContent=taka(low)+' – '+taka(high);estimateCaption.textContent=area.toLocaleString('en-IN')+' SFT · Approximate total interior budget';estimateWa.href='https://wa.me/8801793935032?text='+encodeURIComponent('Hello LightUp Interior, please discuss an interior project estimate for '+area.toLocaleString('en-IN')+' SFT. Approximate total budget range: '+taka(low)+' – '+taka(high)+'.');estimateWa.style.display='inline-flex';}
 estimateBtn.addEventListener('click',calculateEstimate);areaField.addEventListener('keydown',e=>{if(e.key==='Enter')calculateEstimate();});
-\nconst toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('#site-nav');
+
+const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('#site-nav');
 toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
 document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelector('.filter.active')?.classList.remove('active');btn.classList.add('active');document.querySelectorAll('.project').forEach(card=>{card.hidden=btn.dataset.filter!=='All'&&card.dataset.category!==btn.dataset.filter;});}));
