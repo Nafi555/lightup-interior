@@ -78,3 +78,8 @@
 - Reworked the homepage into an editorial, premium layout inspired by the reference's structure: split hero with layered imagery, portfolio immediately after hero, then about, services, process, values, cost estimator, consultation, contact and FAQ.
 - Kept LightUp's own black/orange identity, approved logo, English copy and actual contact details. Do not copy reference-site proprietary content, logos, client list, testimonials or unverified claims.
 - Retained project filters/detail galleries, mobile menu, WhatsApp enquiry form and the total-budget-only estimator. Validate script syntax and test the main interactions before deployment.
+
+
+## Interaction repair (22 Dec 2026)
+- Repaired the malformed literal newline in the inline JavaScript that prevented the browser from parsing the script. This blocked the navigation menu, project filters and detail gallery, estimator, and WhatsApp contact form from initializing.
+- Validated the inline JavaScript syntax before committing. The site remains a static front-end; contact and estimate requests open WhatsApp and are not stored in a database.
