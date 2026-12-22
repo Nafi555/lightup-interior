@@ -88,3 +88,9 @@
 ## Reference-led visual update (22 Dec 2026)
 - Updated the homepage to use a full-width photographic hero banner and a clearer portfolio-first hierarchy, closer to the supplied Interior Studio reference structure while retaining LightUp's black/orange identity and original copy.
 - Expanded the main navigation with a Home link. No unverified client logos, testimonials, awards, or project claims were copied from the reference site.
+
+
+## WhatsApp pre-filled enquiries (22 Dec 2026)
+- Added distinct pre-filled WhatsApp messages to Let's Talk, estimate discussion (generic fallback before calculation), footer WhatsApp, floating WhatsApp, and project detail CTA links.
+- Existing Free Consultation, calculated-estimate (includes area and estimated budget range), and contact-form (includes submitted form details) messages are preserved.
+- All WhatsApp CTAs open the business number +8801793935032 with an enquiry relevant to the action.
