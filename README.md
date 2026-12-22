@@ -83,3 +83,8 @@
 ## Interaction repair (22 Dec 2026)
 - Repaired the malformed literal newline in the inline JavaScript that prevented the browser from parsing the script. This blocked the navigation menu, project filters and detail gallery, estimator, and WhatsApp contact form from initializing.
 - Validated the inline JavaScript syntax before committing. The site remains a static front-end; contact and estimate requests open WhatsApp and are not stored in a database.
+
+
+## Reference-led visual update (22 Dec 2026)
+- Updated the homepage to use a full-width photographic hero banner and a clearer portfolio-first hierarchy, closer to the supplied Interior Studio reference structure while retaining LightUp's black/orange identity and original copy.
+- Expanded the main navigation with a Home link. No unverified client logos, testimonials, awards, or project claims were copied from the reference site.
