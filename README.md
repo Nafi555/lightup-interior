@@ -52,3 +52,14 @@
 
 ## Change log
 - 2026-12-22: Rebuilt the static homepage structure and interactions using the user's reference direction, preserving the existing logo. Confirmed office and phone details updated to Plant S.R, Kandirpar, Cumilla, Bangladesh and 01793935032. Added six clearly-labelled demo projects, category filters, project detail modal, process, services, contact enquiry via WhatsApp and FAQ. Production deployment must be verified separately.
+
+
+## Portfolio case-study upgrade (2026-12-22)
+- The six portfolio entries now open a richer project-detail modal rather than a short one-image popup.
+- Each detail view includes four image views, project overview, project size, design style, room/scope list, colour palette, material direction and a WhatsApp CTA.
+- Portfolio labels use **Concept Study** / illustrative concept language. These are AI-assisted design concepts and must not be described as verified completed client projects or actual commissioned work.
+- The room gallery is intended to read as a coherent project story. When replacing gallery images, use images of the same interior/project and assign each image to the correct room (living, dining, kitchen, bedroom, reception, meeting room, etc.). Avoid unrelated image combinations in one project.
+- Keep project card order aligned with the `caseStudies` array in the main script: card index 0 maps to data item 0, and so on. If adding, removing or reordering cards, update the data array in exactly the same order.
+- Gallery thumbnails switch the main image. Modal can be closed by its close button, backdrop click or Escape key.
+- Future improvement: replace generic remote stock/demo images with curated AI-generated, stylistically consistent image sets or actual LightUp project photography. Prefer one generated set per project with matching materials, architecture, furniture and lighting across all room views.
+- User feedback: current project cards looked too obviously like generic demos. The goal is a polished European-inspired interior portfolio with believable room-by-room storytelling and detailed case studies, while keeping all demo/concept disclosure transparent.
