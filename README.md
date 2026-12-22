@@ -63,3 +63,11 @@
 - Gallery thumbnails switch the main image. Modal can be closed by its close button, backdrop click or Escape key.
 - Future improvement: replace generic remote stock/demo images with curated AI-generated, stylistically consistent image sets or actual LightUp project photography. Prefer one generated set per project with matching materials, architecture, furniture and lighting across all room views.
 - User feedback: current project cards looked too obviously like generic demos. The goal is a polished European-inspired interior portfolio with believable room-by-room storytelling and detailed case studies, while keeping all demo/concept disclosure transparent.
+
+
+## Cost estimator and reference-inspired UX update (2026-12-22)
+- Added a responsive **Interior Cost Estimator** section and navigation link.
+- Visitor enters only the space area in square feet; the UI displays only the approximate total budget range in BDT. It intentionally does not disclose the internal per-SFT calculation rate anywhere in visible website copy.
+- Current estimate is calculated internally as area × 2,000 to area × 2,500 BDT. Example: 1,000 SFT displays ৳20,00,000 – ৳25,00,000. This is a planning estimate only, not a binding quotation; scope, materials, finishes and site conditions can change the final cost.
+- After calculation, visitor can open WhatsApp with the area and estimated total range prefilled.
+- Reference-inspired information architecture includes clear navigation, service discovery, category-filtered portfolio, detailed project case studies, design process, brand values, testimonials/FAQ and consultation/contact actions. Keep the implementation original to LightUp; do not copy another studio's proprietary text, assets, reviews, clients or claims.
