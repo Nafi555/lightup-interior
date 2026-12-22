@@ -71,3 +71,10 @@
 - Current estimate is calculated internally as area × 2,000 to area × 2,500 BDT. Example: 1,000 SFT displays ৳20,00,000 – ৳25,00,000. This is a planning estimate only, not a binding quotation; scope, materials, finishes and site conditions can change the final cost.
 - After calculation, visitor can open WhatsApp with the area and estimated total range prefilled.
 - Reference-inspired information architecture includes clear navigation, service discovery, category-filtered portfolio, detailed project case studies, design process, brand values, testimonials/FAQ and consultation/contact actions. Keep the implementation original to LightUp; do not copy another studio's proprietary text, assets, reviews, clients or claims.
+
+
+## Functional repair and visual redesign (2026-12-22)
+- Repaired malformed literal newline escape in the inline script that could prevent all interactive functions from initializing.
+- Reworked the homepage into an editorial, premium layout inspired by the reference's structure: split hero with layered imagery, portfolio immediately after hero, then about, services, process, values, cost estimator, consultation, contact and FAQ.
+- Kept LightUp's own black/orange identity, approved logo, English copy and actual contact details. Do not copy reference-site proprietary content, logos, client list, testimonials or unverified claims.
+- Retained project filters/detail galleries, mobile menu, WhatsApp enquiry form and the total-budget-only estimator. Validate script syntax and test the main interactions before deployment.
