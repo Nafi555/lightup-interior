@@ -39,12 +39,34 @@ html{scroll-padding-top:100px}header{height:100px;position:sticky;top:0;padding:
 @media(max-width:850px){header{padding:0 4%}nav{gap:12px}.hero-inner{gap:25px}.hero-visual{height:420px}.hero-main{width:88%}.hero-inset{height:160px}.projects{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){header{height:80px}.logo{width:92px;height:75px;flex-basis:92px}nav{top:72px;left:4%;right:4%;padding:22px}.hero{min-height:auto}.hero-inner{min-height:0;grid-template-columns:1fr;gap:0}.hero-copy{padding:65px 0 12px}.hero h1{font-size:48px}.hero-foot{margin-top:36px;flex-wrap:wrap}.hero-visual{height:340px;margin:20px 0 35px}.hero-main{width:88%;height:100%}.hero-inset{height:135px;width:40%;border-width:6px;bottom:18px}.hero-stamp{bottom:20px;padding:12px 15px}.section{padding:68px 0}.projects,.services,.process,.testimonials{grid-template-columns:1fr}.project img{height:290px}.split{gap:30px}.split img{height:340px}.process article,.process article:nth-child(3n+2),.process article:nth-child(3n){padding:22px 0;border-left:0;min-height:0}.contact-grid{gap:28px}.estimator{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:420px){.hero h1{font-size:43px}.hero-foot{font-size:8px;gap:8px}.header-talk{font-size:9px!important;padding:9px!important}.project img{height:250px}}
+
+/* Reference-led homepage treatment: full-width photographic hero and stronger portfolio-first hierarchy */
+.hero{min-height:620px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(8,8,8,.88) 0%,rgba(8,8,8,.68) 48%,rgba(8,8,8,.22) 100%),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=90') center/cover no-repeat}
+.hero-inner{display:block;min-height:620px;align-content:center}
+.hero-copy{max-width:740px;padding:100px 0}
+.hero .ey{color:#ff9a50}
+.hero h1{color:#fff;font-size:clamp(48px,6.6vw,82px);letter-spacing:-1px}
+.hero h1 em{color:var(--orange)}
+.hero p{color:#f1efec;max-width:590px}
+.hero-link{color:#fff;border-color:#fff}
+.hero-visual{display:none}
+#projects{padding-top:82px}
+#projects .center{max-width:760px}
+#projects .center .h{max-width:690px}
+header{box-shadow:0 5px 24px #0000000b}
+@media(max-width:700px){
+ .hero{min-height:540px}
+ .hero-inner{min-height:540px}
+ .hero-copy{padding:75px 0}
+ .hero h1{font-size:clamp(43px,11vw,56px)}
+}
+
 </style>
 </head>
 <body>
 <header class="wrap"><a class="logo" href="#" aria-label="LightUp Interior home"><img src="/lightup-logo.svg" alt="LightUp Interior logo" width="116" height="88"></a>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-<nav id="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#estimator">Cost Estimate</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+<nav id="site-nav" aria-label="Main navigation"><a href="#">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#estimator">Cost Estimate</a><a href="#contact">Contact</a></nav>
 <a class="btn header-talk" href="https://wa.me/8801793935032">Let's Talk</a></header>
 <main>
 <section class="hero"><div class="hero-inner wrap"><article class="hero-copy"><div class="ey">LIGHTUP INTERIOR · CUMILLA, BANGLADESH</div><h1>Designing spaces.<br><em>Elevating living.</em></h1><p>Thoughtful interior design shaped around your lifestyle, your work and the way you want to feel in every space.</p><div class="hero-actions"><a class="btn" href="#projects">Explore Our Projects <span>↗</span></a><a class="hero-link" href="#contact">Book a Consultation <span>↗</span></a></div><div class="hero-foot"><span>RESIDENTIAL</span><i></i><span>COMMERCIAL</span><i></i><span>3D VISUALISATION</span></div></article><div class="hero-visual"><img class="hero-main" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=90" alt="Warm contemporary living room"><img class="hero-inset" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=700&q=85" alt="Modern interior detail"><div class="hero-stamp"><b>01</b><span>Spaces with<br>purpose.</span></div></div></div></section>
